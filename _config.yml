@@ -9,4 +9,4 @@ title: Documentation
 repo: ucsb-cs156-f26/proj-dining-f26-08
 owner: ucsb-cs156-f26
 repo_name: proj-dining-f26-08
-pull_requests: [{"author":{"id":"U_kgDOBrvATA","is_bot":false,"login":"s-kyli","name":"vq37"},"backend":false,"frontend":true,"frontendSrc":true,"headRefName":"fix-footer-mutation-test-fail","number":61,"title":"added test to kill stryker mutation in footer.jsx","url":"https://github.com/ucsb-cs156-f26/proj-dining-f26-08/pull/61"}]
+pull_requests: []
