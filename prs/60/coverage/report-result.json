@@ -1,5 +1,5 @@
 ---
-report_result: failed
-report_written: false
+report_result: passed
+report_written: true
 ---
-{"result": "failed", "report_written": false, "commit": "4a107e74f0ca4f9a493eeb63034e3c2df2116a28", "run": "https://github.com/ucsb-cs156-f26/proj-dining-f26-08/actions/runs/46784884392"}
+{"result": "passed", "report_written": true, "commit": "c3aaf06a9060b606e83b570901ae7c188e18d1b5", "run": "https://github.com/ucsb-cs156-f26/proj-dining-f26-08/actions/runs/46788501353"}
